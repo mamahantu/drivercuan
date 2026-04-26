@@ -9,23 +9,6 @@
 
 ---
 
-## LANGKAH 1 — Upload ke GitHub Pages (10 menit)
-
-1. Buka https://github.com → login atau daftar gratis
-2. Klik tombol "+" → "New repository"
-3. Nama repository: `drivercuan`
-4. Pilih "Public"
-5. Klik "Create repository"
-6. Klik "uploading an existing file"
-7. Upload SEMUA file di folder ini (termasuk folder icons/)
-8. Klik "Commit changes"
-9. Pergi ke Settings → Pages
-10. Source: pilih "main" branch → folder "/ (root)"
-11. Klik Save
-12. Tunggu 2-3 menit → URL akan muncul: https://USERNAME.github.io/drivercuan
-
----
-
 ## LANGKAH 2 — Install di HP Android
 
 1. Buka URL aplikasi di Chrome Android
